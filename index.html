@@ -38,11 +38,11 @@ footer{margin-top:40px;color:var(--sub);font-size:12px;text-align:center;}
 <p class="meta">事故预测 · 道路安全 · 交通预测 · SHAP 可解释性 &nbsp;|&nbsp; 数据源 arXiv，每日自动更新</p>
 
 <div class="stats">
-<div class="stat"><b>8</b>近 7 天论文总数</div>
+<div class="stat"><b>9</b>近 7 天论文总数</div>
 <div class="stat"><b>5</b>交通事故与道路安全</div>
-<div class="stat"><b>3</b>交通预测</div>
+<div class="stat"><b>4</b>交通预测</div>
 <div class="stat"><b>0</b>可解释性 × 交通（SHAP）</div>
-<div class="stat"><b>2026-12-01</b>最后更新</div>
+<div class="stat"><b>2026-12-02</b>最后更新</div>
 </div>
 <h2>交通事故与道路安全（5 篇）</h2>
 <div class="paper">
@@ -80,7 +80,14 @@ footer{margin-top:40px;color:var(--sub);font-size:12px;text-align:center;}
 <details><summary>摘要</summary><div class="abs">Potholes, recognized as the second most frequent pre-crash event, compromise traffic safety, vehicle structural integrity, and ride comfort. Existing countermeasures, primarily active suspension control and longitudinal speed regulation, struggle to mitigate structural impacts without increasing multi-vehicle conflict risks, particularly rear-end collisions. Leveraging extended preview information on pothole geometry and location through vehicle-to-everything (V2X) communication, this study proposes a vehicle-dynamics-aware motion planning framework incorporating proactive intra-lane lateral maneuvering to extend conventional mitigation strategies. The framework integrates microscopic tire-pothole impact mechanics, vertical quarter-car dynamics, and car-following behaviors within a unified closed-loop simulation environment. Curriculum learning is incorporated into the Soft Actor-Critic (SAC) algorithm to progressively increase task complexity, mitigating training instability caused by abrupt and sparse physical impact penalties. Comprehensive simulations across diverse pothole geometries, preview distances, speed ranges, and car-following interactions validate the framework. For geometrically avoidable hazards, the trained policy executes proactive lateral bypassing, achieving 95.8% impact-load compliance while reducing pothole-passage travel time by approximately 50%. Under unavoidable conditions, adaptive speed regulation achieves 46.7% impact-load compliance while reducing rear-end collisions from 13.3% to 1.7% compared with braking-heavy baselines. These results demonstrate the potential of integrating low-level physical dynamic constraints into motion planning frameworks to enhance localized hazard mitigation.</div></details>
 <div class="links"><a href="http://arxiv.org/abs/2611.35065v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2611.35065v1" target="_blank">PDF</a></div>
 </div>
-<h2>交通预测（3 篇）</h2>
+<h2>交通预测（4 篇）</h2>
+<div class="paper">
+<h3><a href="http://arxiv.org/abs/2612.02281v1" target="_blank">TC-GNN-Flow: Relational Coupling Flows with Calibrated Intervals for Traffic Forecasting</a></h3>
+<div class="authors">YongKyung Oh</div>
+<div class="tags"><span class="tag date">2026-12-01</span><span class="tag">cs.LG</span></div>
+<details><summary>摘要</summary><div class="abs">Traffic forecasting over sensor networks requires models that represent temporal evolution and multivariate dependence while keeping inference cost manageable. Neural ODE-based forecasters provide a continuous-time formulation, but their reliance on iterative numerical solvers can make inference expensive in high-dimensional sensor networks. Many graph forecasters also depend on predefined road-network topology, which may not capture time-varying, data-driven dependencies. We propose TC-GNN-Flow, a relational-flow framework for traffic forecasting over sensor networks. The model combines a temporal-convolution encoder that aggregates learned representation channels through data-derived graphs with a solver-free Coupling Flow temporal module. For interval estimation, the model uses Flow-CQR, a conformalized quantile-regression calibration of flow-derived latent-sampling quantiles on a validation split. Experiments on four PeMS traffic benchmarks show competitive point-forecasting accuracy, while parameter-matched temporal-module comparisons indicate lower forward latency than differential-equation-based replacements. Across the uncertainty evaluations, uncalibrated Flow Latent Sampling gives narrow but under-covered intervals, while Flow-CQR keeps coverage near the 80\% target and attains the lowest interval score among the evaluated interval methods.</div></details>
+<div class="links"><a href="http://arxiv.org/abs/2612.02281v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.02281v1" target="_blank">PDF</a></div>
+</div>
 <div class="paper">
 <h3><a href="http://arxiv.org/abs/2611.35566v1" target="_blank">A Graph Learning Approach for Network-Wide Real-Time Traffic Flow Prediction During Wildfire Evacuations</a></h3>
 <div class="authors">Md Nafees Fuad Rafi, Samiul Hasan</div>
