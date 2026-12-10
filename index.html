@@ -38,11 +38,11 @@ footer{margin-top:40px;color:var(--sub);font-size:12px;text-align:center;}
 <p class="meta">事故预测 · 道路安全 · 交通预测 · SHAP 可解释性 &nbsp;|&nbsp; 数据源 arXiv，每日自动更新</p>
 
 <div class="stats">
-<div class="stat"><b>9</b>近 7 天论文总数</div>
+<div class="stat"><b>8</b>近 7 天论文总数</div>
 <div class="stat"><b>6</b>交通事故与道路安全</div>
-<div class="stat"><b>2</b>交通预测</div>
+<div class="stat"><b>1</b>交通预测</div>
 <div class="stat"><b>1</b>可解释性 × 交通（SHAP）</div>
-<div class="stat"><b>2026-12-09</b>最后更新</div>
+<div class="stat"><b>2026-12-10</b>最后更新</div>
 </div>
 <h2>交通事故与道路安全（6 篇）</h2>
 <div class="paper">
@@ -87,20 +87,13 @@ footer{margin-top:40px;color:var(--sub);font-size:12px;text-align:center;}
 <details><summary>摘要</summary><div class="abs">This paper presents a novel approach for real-time traffic accident prediction that leverages a clustering-based methodology and integrates multiple data sources, including historical accident records, traffic conditions, weather information, and road infrastructure characteristics. The proposed system identifies accident-prone zones by analyzing geospatial patterns in accident occurrences and clusters these zones based on multi-criteria similarities. Subsequently, six predictive models are trained separately on each cluster to capture context-specific risk factors. The performance of the cluster-based models is evaluated against a global model trained on the entire dataset, showing that specialized models outperform the global model in detecting accident occurrences, with significant improvements in recall and F1-score. Further, the generalization ability of the approach is assessed by predicting accident occurrences in previously unseen zones, demonstrating the effectiveness of the clustering approach. To enhance interpretability, the integration of LIME (Local Interpretable Model-agnostic Explanations) is proposed to provide textual explanations for each prediction, supporting informed decision-making and proactive accident prevention.</div></details>
 <div class="links"><a href="http://arxiv.org/abs/2612.06381v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.06381v1" target="_blank">PDF</a></div>
 </div>
-<h2>交通预测（2 篇）</h2>
+<h2>交通预测（1 篇）</h2>
 <div class="paper">
 <h3><a href="http://arxiv.org/abs/2612.08486v1" target="_blank">Macro-Micro Tucker Decomposition with Adaptive Historical Dependencies for Online Traffic Prediction</a></h3>
 <div class="authors">Quan Yu, Jie Ni, Yu-Hong Dai, Xiongjun Zhang</div>
 <div class="tags"><span class="tag date">2026-12-05</span><span class="tag">math.OC</span></div>
 <details><summary>摘要</summary><div class="abs">Accurate and efficient online traffic prediction is essential for real-time traffic management. Predicting multiple future time points at once is challenging, particularly when a separate temporal state must be estimated for each prediction step. In fixed-lag autoregressive models, this task is further constrained by historical references selected through predefined temporal offsets rather than according to current traffic conditions. To address these challenges, we propose MTAH, a \underline{M}acro--micro \underline{T}ucker decomposition framework with \underline{A}daptive \underline{H}istorical dependencies. MTAH groups consecutive observations into non-overlapping patches and organizes them into a third-order tensor, explicitly representing temporal evolution across patches and traffic variations within each patch. A robust group sparse Tucker model then separates low-rank traffic structure from sparse anomalies and represents each patch by a macroscopic latent state. This representation allows future observations to be reconstructed from predicted patch-level states, reducing the number of latent states to be estimated without changing the physical prediction horizon. To predict these states, a temporal similarity graph is jointly learned to identify historical traffic patterns resembling current conditions, and their subsequent evolution provides adaptive references for prediction. As new observations arrive, a sequential update scheme adapts the model without reoptimizing all historical states. An alternating direction method of multipliers based algorithm with convergence guarantees is developed for optimization. Experiments on four PeMS datasets demonstrate the prediction accuracy and computational efficiency of MTAH. Further evaluations show its robustness to structured missing observations and sparse noise.</div></details>
 <div class="links"><a href="http://arxiv.org/abs/2612.08486v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.08486v1" target="_blank">PDF</a></div>
-</div>
-<div class="paper">
-<h3><a href="http://arxiv.org/abs/2612.03686v1" target="_blank">TraffiCL: Regime-Aware Continual Learning for Traffic Forecasting</a></h3>
-<div class="authors">Lilin Chen, Weiying Chen, Bogen Lin, Hao Xue</div>
-<div class="tags"><span class="tag date">2026-12-02</span><span class="tag">cs.LG</span></div>
-<details><summary>摘要</summary><div class="abs">Large-scale transportation systems continuously generate streams of spatiotemporal data whose distributions evolve over time. Learning from such evolving data requires forecasting models to adapt to emerging traffic patterns while preserving and reusing historical knowledge. This is particularly challenging because traffic dynamics exhibit both non-stationarity and recurrence, where similar global traffic regimes may reappear after long intervals while exhibiting different local operating states. Existing continual learning approaches primarily focus on mitigating catastrophic forgetting, while task-specific parameter expansion can increase model complexity and limit knowledge reuse across recurring distributions. To address these challenges, we propose TraffiCL, a regime-aware continual learning framework for long-term traffic forecasting. TraffiCL employs a shared Transformer-based forecasting backbone and a hierarchical domain-state routing mechanism to distinguish global traffic regimes from local operating states. Dynamically expandable yet capacity-bounded experts enable selective knowledge reuse and distribution-specific adaptation while controlling model growth. Furthermore, task-balanced historical replay and teacher-guided knowledge retention support continual adaptation and mitigate catastrophic forgetting. We evaluate TraffiCL on eight heterogeneous real-world traffic datasets spanning diverse transportation systems, temporal resolutions, spatial scales, and forecasting horizons. Experimental results averaged over five random seeds (42-46) demonstrate that TraffiCL reduces the dataset-averaged normalized MAE by approximately 5.8% compared with InfLoRA, the strongest continual learning baseline in terms of average normalized MAE across the eight datasets.</div></details>
-<div class="links"><a href="http://arxiv.org/abs/2612.03686v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.03686v1" target="_blank">PDF</a></div>
 </div>
 <h2>可解释性 × 交通（SHAP）（1 篇）</h2>
 <div class="paper">
