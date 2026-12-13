@@ -38,11 +38,11 @@ footer{margin-top:40px;color:var(--sub);font-size:12px;text-align:center;}
 <p class="meta">事故预测 · 道路安全 · 交通预测 · SHAP 可解释性 &nbsp;|&nbsp; 数据源 arXiv，每日自动更新</p>
 
 <div class="stats">
-<div class="stat"><b>6</b>近 7 天论文总数</div>
+<div class="stat"><b>5</b>近 7 天论文总数</div>
 <div class="stat"><b>4</b>交通事故与道路安全</div>
-<div class="stat"><b>2</b>交通预测</div>
+<div class="stat"><b>1</b>交通预测</div>
 <div class="stat"><b>0</b>可解释性 × 交通（SHAP）</div>
-<div class="stat"><b>2026-12-12</b>最后更新</div>
+<div class="stat"><b>2026-12-13</b>最后更新</div>
 </div>
 <h2>交通事故与道路安全（4 篇）</h2>
 <div class="paper">
@@ -73,20 +73,13 @@ footer{margin-top:40px;color:var(--sub);font-size:12px;text-align:center;}
 <details><summary>摘要</summary><div class="abs">Assessing the behavior of surrounding vehicles is essential for safe maneuvering in connected traffic, yet existing approaches often rely on coarse behavioral categories and assessments from individual observers. This paper presents PeerLens, a multi-observer framework that assigns a continuous behavior score in (0,1] to each vehicle based on kinematic information observable to neighboring vehicles. Each observer extracts five behavioral features, selected from a survey of 225 road users, and uses observation windows that adapt to local congestion. A Self-Organizing Map (SOM) discovers behavioral patterns, and the Kullback-Leibler divergence between each pattern and an evolving safe-driving reference is used to derive behavioral scores. A cloud-based aggregation mechanism combines scores reported by multiple observers, accounting for monitoring duration, observer credibility, and proximity, to maintain persistent vehicle ratings. Evaluated on NGSIM US-101, WUT-NGSIM, and a modified Waymo Open Dataset, PeerLens achieves 82-85% accuracy and macro-F1 in three-level risk classification. With observer-report corruption under 20%, PeerLens aggregation limits accuracy degradation to 0.3 to 0.4 percentage points. PeerLens offers continuous, multi-observer assessment of driving behavior to inform risk-aware cooperative maneuvering and traffic management.</div></details>
 <div class="links"><a href="http://arxiv.org/abs/2612.10035v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.10035v1" target="_blank">PDF</a></div>
 </div>
-<h2>交通预测（2 篇）</h2>
+<h2>交通预测（1 篇）</h2>
 <div class="paper">
 <h3><a href="http://arxiv.org/abs/2612.16676v1" target="_blank">TFPP-LLM: Temporal-Frequency Poly-Scale Patching for LLM-Based Topology-Agnostic Mobile Traffic Forecasting</a></h3>
 <div class="authors">Xintong Wang, Haihan Nan, Ruidong Li</div>
 <div class="tags"><span class="tag date">2026-12-10</span><span class="tag">cs.LG</span><span class="tag">cs.NI</span></div>
 <details><summary>摘要</summary><div class="abs">Capacity planners that do not own the underlying network, such as operators sharing base stations and virtual operators, must forecast traffic from aggregated histories, while topology, routing relationships, and base-station metadata are withheld. Under this topology-agnostic regime, a forecaster must capture multi-scale variation and periodic structure from topology-free inputs. Existing forecasters, however, either model temporal patterns at different resolutions or combine frequency representations without aligning local temporal-frequency structures across scales or exploiting communication-domain context. We present TFPP-LLM, a large language model (LLM)-based forecaster that constructs matched temporal and spectral patches at multiple sub-daily scales and integrates them through temporally queried hybrid attention with cross-branch alignment. Reprogramming attention maps the fused representations through vocabulary-derived latent prototypes to produce numerical tokens in the LLM embedding space. These tokens are concatenated with communication-oriented prompt tokens and processed by a frozen LLM backbone. Across six scenarios, TFPP-LLM ranks first in 11 of 12 horizon-averaged mean squared error (MSE) and mean absolute error (MAE) comparisons and achieves the lowest MAE on all five targets under direct cross-scenario inference without target-scenario training. For Internet capacity pre-allocation, it reduces shortage-wastage Cost and 95th-percentile (P95) Shortage Ratio by 17.6% and 48.4%, respectively, relative to Historical Mean.</div></details>
 <div class="links"><a href="http://arxiv.org/abs/2612.16676v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.16676v1" target="_blank">PDF</a></div>
-</div>
-<div class="paper">
-<h3><a href="http://arxiv.org/abs/2612.08486v1" target="_blank">Macro-Micro Tucker Decomposition with Adaptive Historical Dependencies for Online Traffic Prediction</a></h3>
-<div class="authors">Quan Yu, Jie Ni, Yu-Hong Dai, Xiongjun Zhang</div>
-<div class="tags"><span class="tag date">2026-12-05</span><span class="tag">math.OC</span></div>
-<details><summary>摘要</summary><div class="abs">Accurate and efficient online traffic prediction is essential for real-time traffic management. Predicting multiple future time points at once is challenging, particularly when a separate temporal state must be estimated for each prediction step. In fixed-lag autoregressive models, this task is further constrained by historical references selected through predefined temporal offsets rather than according to current traffic conditions. To address these challenges, we propose MTAH, a \underline{M}acro--micro \underline{T}ucker decomposition framework with \underline{A}daptive \underline{H}istorical dependencies. MTAH groups consecutive observations into non-overlapping patches and organizes them into a third-order tensor, explicitly representing temporal evolution across patches and traffic variations within each patch. A robust group sparse Tucker model then separates low-rank traffic structure from sparse anomalies and represents each patch by a macroscopic latent state. This representation allows future observations to be reconstructed from predicted patch-level states, reducing the number of latent states to be estimated without changing the physical prediction horizon. To predict these states, a temporal similarity graph is jointly learned to identify historical traffic patterns resembling current conditions, and their subsequent evolution provides adaptive references for prediction. As new observations arrive, a sequential update scheme adapts the model without reoptimizing all historical states. An alternating direction method of multipliers based algorithm with convergence guarantees is developed for optimization. Experiments on four PeMS datasets demonstrate the prediction accuracy and computational efficiency of MTAH. Further evaluations show its robustness to structured missing observations and sparse noise.</div></details>
-<div class="links"><a href="http://arxiv.org/abs/2612.08486v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.08486v1" target="_blank">PDF</a></div>
 </div>
 <h2>可解释性 × 交通（SHAP）（0 篇）</h2>
 <div class="empty">近 7 天没有新论文</div>
