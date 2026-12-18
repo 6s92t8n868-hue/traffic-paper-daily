@@ -38,11 +38,11 @@ footer{margin-top:40px;color:var(--sub);font-size:12px;text-align:center;}
 <p class="meta">事故预测 · 道路安全 · 交通预测 · SHAP 可解释性 &nbsp;|&nbsp; 数据源 arXiv，每日自动更新</p>
 
 <div class="stats">
-<div class="stat"><b>10</b>近 7 天论文总数</div>
+<div class="stat"><b>9</b>近 7 天论文总数</div>
 <div class="stat"><b>5</b>交通事故与道路安全</div>
-<div class="stat"><b>4</b>交通预测</div>
+<div class="stat"><b>3</b>交通预测</div>
 <div class="stat"><b>1</b>可解释性 × 交通（SHAP）</div>
-<div class="stat"><b>2026-12-17</b>最后更新</div>
+<div class="stat"><b>2026-12-18</b>最后更新</div>
 </div>
 <h2>交通事故与道路安全（5 篇）</h2>
 <div class="paper">
@@ -80,7 +80,14 @@ footer{margin-top:40px;color:var(--sub);font-size:12px;text-align:center;}
 <details><summary>摘要</summary><div class="abs">Learned surrogates can predict a crash step by step on the finite element mesh, each state from the one before, with contact taken from the predicted geometry and the predicted material state fed back. Their autoregressive rollouts accumulate errors. A comparison of temporal prediction strategies by Akhare et al. on a design of experiments of an OpenRadioss bumper beam in a pole impact (135 runs) reports the highest accuracy for time-conditional prediction, competitive accuracy at minimal training overhead for one-shot prediction, and an unstable autoregressive rollout over 50 steps. This paper takes up this point on the same design. It presents CrashDefNet, open research software for learned crash simulation developed for the autoregressive scheme, and the physical modelling of the data it is built on: contact edges between the nodes of the shells, rebuilt from the predicted positions at every step; the signed distance to the analytic pole; the membrane and bending stress and the plastic strain, fed back as the state of the material; thickness and yield stress on nodes and mesh edges; and the vehicle as a rigid body. A MeshGraphNet-Transformer with 0.51 M parameters is trained on single steps with input noise, scheduled sampling and loss terms on edge stretch and vehicle velocity, in 7.3 h on one GPU. From the undeformed state it predicts the whole impact, 50 steps of 2 ms, in about 8 s per run. The validation error falls over the training, and in all 14 test runs the rollout does not diverge: over the 50 steps the error stays below the displacement the run has reached; the vehicle springs back in all 9 test runs in which it does in the simulation. Measured on graphs built from copies of its states, training and rollout steps fit graphs of 2.4 M nodes on one 16 GB GPU, with memory and time growing linearly with the nodes, and three GPUs train an epoch 2.6 times as fast as one.</div></details>
 <div class="links"><a href="http://arxiv.org/abs/2612.18233v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.18233v1" target="_blank">PDF</a></div>
 </div>
-<h2>交通预测（4 篇）</h2>
+<h2>交通预测（3 篇）</h2>
+<div class="paper">
+<h3><a href="http://arxiv.org/abs/2612.28976v1" target="_blank">DeFT: Learning Dynamic Deviations with Template Guidance for Traffic Forecasting</a></h3>
+<div class="authors">Qi Feng, Zidong Wang, Yujie Cui, Yibo Wu 等</div>
+<div class="tags"><span class="tag date">2026-12-17</span><span class="tag">cs.AI</span></div>
+<details><summary>摘要</summary><div class="abs">Traffic forecasting is a core task in intelligent transportation systems. From a temporal perspective, traffic flow exhibits stable periodic patterns and dynamic deviations.Existing decomposition-based approaches commonly model these two components separately. However, the evolution of traffic deviations is often closely related to the underlying periodic patterns. Consequently, these patterns can provide valuable guidance for forecasting future deviations. Motivated by this, we propose Deviation Forecasting with Template Guidance (DeFT), which explicitly leverages fixed daily cycle templates to guide the prediction of dynamic deviations. Specifically, a deviation encoder jointly encodes historical deviations and the corresponding template segment to characterize the current traffic state. A template encoder incorporates this state at the forecast boundary and recurrently processes the future template to capture the evolution of deviations. A single layer spatial temporal Transformer further models dependencies across time steps and sensors. The predicted deviations are added to the corresponding template values to obtain the final forecasts. Extensive experiments on eight real-world traffic datasets demonstrate that DeFT achieves state-of-the-art performance.</div></details>
+<div class="links"><a href="http://arxiv.org/abs/2612.28976v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.28976v1" target="_blank">PDF</a></div>
+</div>
 <div class="paper">
 <h3><a href="http://arxiv.org/abs/2612.18347v1" target="_blank">Spatial Operators Converge, Temporal Operators Diverge: A Factorial Study of Representational Identity in Traffic Forecasting</a></h3>
 <div class="authors">Soban Nasir Lone, Hamza Begic, Constantinos Antoniou</div>
@@ -94,20 +101,6 @@ footer{margin-top:40px;color:var(--sub);font-size:12px;text-align:center;}
 <div class="tags"><span class="tag date">2026-12-11</span><span class="tag">cs.LG</span></div>
 <details><summary>摘要</summary><div class="abs">Probabilistic forecasting of spatial fields and temporal trajectories requires modeling not only marginal predictive distributions but also the cross-dimensional dependence among outcomes. However, existing forecasting models often provide limited flexibility in combining information across these dimensions, making it difficult to explicitly characterize their interactions. To address this challenge, we propose Adaptive Transformation Fields (ATF), which integrates input-dependent transformations into conditional diffusion models for probabilistic forecasting. ATF supports additive aggregation of individual corrections and their compositional integration through residual transformations, enabling the representation of higher-order interactions. The proposed framework is evaluated through two real-world case studies: weather forecasting on the ERA5 dataset and traffic forecasting on the METR-LA dataset. Benchmark results show that ATF improves marginal and joint probabilistic forecasting scores over conventional diffusion baselines in both applications, highlighting the value of adaptive transformations for structured probabilistic forecasting.</div></details>
 <div class="links"><a href="http://arxiv.org/abs/2612.17974v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.17974v1" target="_blank">PDF</a></div>
-</div>
-<div class="paper">
-<h3><a href="http://arxiv.org/abs/2612.17647v1" target="_blank">SIS-NODE: A Physics-Informed Graph Neural ODE for Spatiotemporal Traffic Propagation</a></h3>
-<div class="authors">Zhiqi Qi, Xuan Di</div>
-<div class="tags"><span class="tag date">2026-12-10</span><span class="tag">cs.LG</span></div>
-<details><summary>摘要</summary><div class="abs">Understanding how traffic congestion propagates across road networks is crucial for urban traffic operation and management. This paper proposes SIS-NODE, a physics-informed graph neural ordinary differential equation (ODE) framework for spatiotemporal traffic propagation guided by SISneT. First, we adapt the networked Susceptible-Infected-Susceptible (SIS) model to traffic (SISneT), a road-segment level ordinary differential equation (ODE) system. Next, a graph neural ODE learns the macroscopic density dynamics from observed trajectories under the guidance of SISneT through physics-informed losses from link-level flow conservation. Experiments using real world data from a highway stretch (NGSIM US-101) and an urban street grid (pNEUMA, Athens) demonstrate that SIS-NODE outperforms physical traffic models and physics-informed neural ODE baselines across short- and long-term traffic prediction tasks.</div></details>
-<div class="links"><a href="http://arxiv.org/abs/2612.17647v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.17647v1" target="_blank">PDF</a></div>
-</div>
-<div class="paper">
-<h3><a href="http://arxiv.org/abs/2612.16676v1" target="_blank">TFPP-LLM: Temporal-Frequency Poly-Scale Patching for LLM-Based Topology-Agnostic Mobile Traffic Forecasting</a></h3>
-<div class="authors">Xintong Wang, Haihan Nan, Ruidong Li</div>
-<div class="tags"><span class="tag date">2026-12-10</span><span class="tag">cs.LG</span><span class="tag">cs.NI</span></div>
-<details><summary>摘要</summary><div class="abs">Capacity planners that do not own the underlying network, such as operators sharing base stations and virtual operators, must forecast traffic from aggregated histories, while topology, routing relationships, and base-station metadata are withheld. Under this topology-agnostic regime, a forecaster must capture multi-scale variation and periodic structure from topology-free inputs. Existing forecasters, however, either model temporal patterns at different resolutions or combine frequency representations without aligning local temporal-frequency structures across scales or exploiting communication-domain context. We present TFPP-LLM, a large language model (LLM)-based forecaster that constructs matched temporal and spectral patches at multiple sub-daily scales and integrates them through temporally queried hybrid attention with cross-branch alignment. Reprogramming attention maps the fused representations through vocabulary-derived latent prototypes to produce numerical tokens in the LLM embedding space. These tokens are concatenated with communication-oriented prompt tokens and processed by a frozen LLM backbone. Across six scenarios, TFPP-LLM ranks first in 11 of 12 horizon-averaged mean squared error (MSE) and mean absolute error (MAE) comparisons and achieves the lowest MAE on all five targets under direct cross-scenario inference without target-scenario training. For Internet capacity pre-allocation, it reduces shortage-wastage Cost and 95th-percentile (P95) Shortage Ratio by 17.6% and 48.4%, respectively, relative to Historical Mean.</div></details>
-<div class="links"><a href="http://arxiv.org/abs/2612.16676v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.16676v1" target="_blank">PDF</a></div>
 </div>
 <h2>可解释性 × 交通（SHAP）（1 篇）</h2>
 <div class="paper">
