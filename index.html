@@ -38,11 +38,11 @@ footer{margin-top:40px;color:var(--sub);font-size:12px;text-align:center;}
 <p class="meta">事故预测 · 道路安全 · 交通预测 · SHAP 可解释性 &nbsp;|&nbsp; 数据源 arXiv，每日自动更新</p>
 
 <div class="stats">
-<div class="stat"><b>3</b>近 7 天论文总数</div>
+<div class="stat"><b>2</b>近 7 天论文总数</div>
 <div class="stat"><b>1</b>交通事故与道路安全</div>
 <div class="stat"><b>1</b>交通预测</div>
-<div class="stat"><b>1</b>可解释性 × 交通（SHAP）</div>
-<div class="stat"><b>2026-12-22</b>最后更新</div>
+<div class="stat"><b>0</b>可解释性 × 交通（SHAP）</div>
+<div class="stat"><b>2026-12-23</b>最后更新</div>
 </div>
 <h2>交通事故与道路安全（1 篇）</h2>
 <div class="paper">
@@ -60,14 +60,8 @@ footer{margin-top:40px;color:var(--sub);font-size:12px;text-align:center;}
 <details><summary>摘要</summary><div class="abs">Traffic forecasting is a core task in intelligent transportation systems. From a temporal perspective, traffic flow exhibits stable periodic patterns and dynamic deviations.Existing decomposition-based approaches commonly model these two components separately. However, the evolution of traffic deviations is often closely related to the underlying periodic patterns. Consequently, these patterns can provide valuable guidance for forecasting future deviations. Motivated by this, we propose Deviation Forecasting with Template Guidance (DeFT), which explicitly leverages fixed daily cycle templates to guide the prediction of dynamic deviations. Specifically, a deviation encoder jointly encodes historical deviations and the corresponding template segment to characterize the current traffic state. A template encoder incorporates this state at the forecast boundary and recurrently processes the future template to capture the evolution of deviations. A single layer spatial temporal Transformer further models dependencies across time steps and sensors. The predicted deviations are added to the corresponding template values to obtain the final forecasts. Extensive experiments on eight real-world traffic datasets demonstrate that DeFT achieves state-of-the-art performance.</div></details>
 <div class="links"><a href="http://arxiv.org/abs/2612.28976v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.28976v1" target="_blank">PDF</a></div>
 </div>
-<h2>可解释性 × 交通（SHAP）（1 篇）</h2>
-<div class="paper">
-<h3><a href="http://arxiv.org/abs/2612.24426v1" target="_blank">How Reliable Are SHAP and LIME Explanations for Network Intrusion Detection? Stability, Faithfulness and Manipulability</a></h3>
-<div class="authors">Clement Amisi Fataki, Pierre Kasengedia Motumbe</div>
-<div class="tags"><span class="tag date">2026-12-15</span><span class="tag">cs.CR</span></div>
-<details><summary>摘要</summary><div class="abs">Security analysts increasingly receive SHAP or LIME explanations next to each intrusion alert, yet whether those explanations can be trusted is rarely checked. We present a reliability audit of post-hoc explanations for flow-based network intrusion detection systems (NIDS) along three axes: stability (to explainer randomness, small input jitter and model retraining), faithfulness (whether the highlighted features actually drive the detector) and manipulability (whether an adversary can make explanations lie). We evaluate TreeSHAP, KernelSHAP and LIME on Random Forest, XGBoost and MLP detectors trained on CIC-IDS2017, CSE-CIC-IDS2018 and UNSW-NB15. We introduce two NIDS-specific manipulation experiments: a scaffolding attack in which a dishonest detector hides the features it truly relies on from auditors, and an explanation-shifting attack in which an attacker applies bounded, increase-only changes to its own traffic so that the alert is still raised but its explanation points the analyst elsewhere. LIME's top-5 features changed between two runs with different seeds on 87-100% of alerts, and SHAP-LIME top-5 agreement was only J = 0.12-0.47. A scaffolded detector kept exactly the original macro-F1 while its hidden features appeared in the top-3 of at most 1% of LIME and 64% of KernelSHAP explanations (nine detector-dataset pairs), and increase-only traffic changes shifted the TreeSHAP explanation of up to 47% of still-detected XGBoost alerts. We release code and a reporting protocol (seed repeats, random-order faithfulness baselines and manipulation checks) that any NIDS study using SHAP or LIME can adopt.</div></details>
-<div class="links"><a href="http://arxiv.org/abs/2612.24426v1" target="_blank">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.24426v1" target="_blank">PDF</a></div>
-</div>
+<h2>可解释性 × 交通（SHAP）（0 篇）</h2>
+<div class="empty">近 7 天没有新论文</div>
 <footer>由 GitHub Actions 每日自动抓取生成 · 关键词可在仓库 scripts/fetch_arxiv.py 中修改</footer>
 </div>
 </body>
